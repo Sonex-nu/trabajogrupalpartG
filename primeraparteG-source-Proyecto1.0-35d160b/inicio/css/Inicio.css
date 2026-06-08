@@ -1,0 +1,214 @@
+/*PANTALLA BIENVENIDA (SECCIÓN PORTADA)*/
+.bienvenida {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 8% 80px 8%;
+    gap: 40px;
+}
+
+.texto-principal {
+    flex: 1;
+    max-width: 550px;
+}
+
+.badge {
+    background-color: #e2eaf4;
+    color: #556a85;
+    padding: 6px 16px;
+    border-radius: 15px;
+    font-size: 13px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.texto-principal h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #0b2240;
+}
+
+.texto-principal p {
+    color: #556575;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* acciones-inicio */
+.acciones-inicio {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-principal {
+    background-color: #0066df;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: #004fb0;
+}
+
+.btn-secundario {
+    border: 2px solid #a3b8cc;
+    color: #556575;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.btn-secundario:hover {
+    background-color: #e2eaf4;
+}
+
+/* Imagen de portada cargada desde CSS */
+.imagen-portada {
+    flex: 1;
+    height: 400px;
+    background-image: url('../img/portada.webp');
+    background-size: cover;
+    background-position: center;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.imagen-portada:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* FRANJA DE CONFIANZA*/
+.franja-confianza {
+    background-color: #0b2240;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 8%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.item-confianza {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icono-c {
+    font-size: 30px;
+}
+
+.item-confianza h4 {
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+
+.item-confianza p {
+    font-size: 13px;
+    color: #a3b8cc;
+}
+
+/*SECCIÓN TECNOLOGÍA É INGENIERÍA */
+.tecnologia {
+    padding: 80px 8%;
+    background-color: white;
+}
+
+.contenedor {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Imagen de beneficios cargada desde CSS */
+.imagen-beneficios {
+    flex: 1;
+    height: 450px;
+    background-image: url('../img/beneficios.avif');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.detalles {
+    flex: 1;
+}
+
+.subtitulo {
+    color: #0066df;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.detalles h2 {
+    font-size: 36px;
+    color: #0b2240;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.detalles p {
+    color: #556575;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.lista-capas {
+    list-style: none;
+}
+
+.lista-capas li {
+    margin-bottom: 15px;
+    padding-left: 15px;
+    border-left: 3px solid #0066df;
+    color: #334455;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.materiales-por-modelo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.bloque-material h4 {
+    color: #0066df;
+    font-size: 16px;
+    margin-bottom: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* RESPONSIVE INICIO */
+@media (max-width: 768px) {
+    .bienvenida {
+        flex-direction: column;
+        text-align: center;
+    }
+    .contenedor {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .imagen-portada, .imagen-beneficios {
+        width: 100%;
+        height: 300px;
+    }
+}
